@@ -329,7 +329,7 @@ export const TextStyleColorPanel: React.FC<TextStyleColorPanelProps> = ({
 
   return (
     <Card ref={containerRef} role="menu" tabIndex={0}>
-      <CardBody>
+      <CardBody className="flex flex-col gap-2">
         {isInitialized && (
           <RecentColorsSection
             onColorSelected={handleColorSelected}
@@ -350,7 +350,7 @@ export const TextStyleColorPanel: React.FC<TextStyleColorPanelProps> = ({
         </CardItemGroup>
 
         <CardItemGroup>
-          <CardGroupLabel>Highlight color</CardGroupLabel>
+          <CardGroupLabel>Background color</CardGroupLabel>
           <ColorGroup
             colors={highlightColorGroups}
             onColorSelected={handleColorSelected}

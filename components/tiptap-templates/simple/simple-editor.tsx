@@ -7,6 +7,7 @@ import { TaskItem, TaskList } from "@tiptap/extension-list";
 import { Subscript } from "@tiptap/extension-subscript";
 import { Superscript } from "@tiptap/extension-superscript";
 import { TextAlign } from "@tiptap/extension-text-align";
+import { Color, TextStyle } from "@tiptap/extension-text-style";
 import { Typography } from "@tiptap/extension-typography";
 import { Placeholder, Selection } from "@tiptap/extensions";
 import { EditorContent, EditorContext, useEditor } from "@tiptap/react";
@@ -73,7 +74,6 @@ import "@/components/tiptap-templates/simple/simple-editor.scss";
 
 import content from "@/components/tiptap-templates/simple/data/content.json";
 import { ColorTextPopover } from "@/components/tiptap-ui/color-text-popover";
-import { Separator } from "@/components/tiptap-ui-primitive/separator";
 import { FloatingElement } from "@/components/tiptap-ui-utils/floating-element";
 
 const MainToolbarContent = ({
@@ -224,6 +224,8 @@ export function SimpleEditor() {
       Superscript,
       Subscript,
       Selection,
+      TextStyle,
+      Color,
       Link.configure({
         openOnClick: true,
         autolink: true,

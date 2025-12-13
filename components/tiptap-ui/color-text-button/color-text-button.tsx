@@ -1,26 +1,26 @@
-'use client';
+"use client";
 
-import React from 'react';
+import React from "react";
 // --- Tiptap UI ---
-import type { UseColorTextConfig } from '@/components/tiptap-ui/color-text-button';
+import type { UseColorTextConfig } from "@/components/tiptap-ui/color-text-button";
 import {
   COLOR_TEXT_SHORTCUT_KEY,
   useColorText,
-} from '@/components/tiptap-ui/color-text-button';
-import { Badge } from '@/components/tiptap-ui-primitive/badge';
+} from "@/components/tiptap-ui/color-text-button";
+import { Badge } from "@/components/tiptap-ui-primitive/badge";
 // --- UI Primitives ---
-import type { ButtonProps } from '@/components/tiptap-ui-primitive/button';
-import { Button } from '@/components/tiptap-ui-primitive/button';
+import type { ButtonProps } from "@/components/tiptap-ui-primitive/button";
+import { Button } from "@/components/tiptap-ui-primitive/button";
 // --- Hooks ---
-import { useTiptapEditor } from '@/hooks/use-tiptap-editor';
+import { useTiptapEditor } from "@/hooks/use-tiptap-editor";
 // --- Lib ---
-import { parseShortcutKeys } from '@/lib/tiptap-utils';
+import { parseShortcutKeys } from "@/lib/tiptap-utils";
 
 // --- Styles ---
-import '@/components/tiptap-ui/color-text-button/color-text-button.scss';
+import "@/components/tiptap-ui/color-text-button/color-text-button.scss";
 
 export interface ColorTextButtonProps
-  extends Omit<ButtonProps, 'type'>,
+  extends Omit<ButtonProps, "type">,
     UseColorTextConfig {
   /**
    * Optional text to display alongside the icon.
@@ -95,8 +95,8 @@ export const ColorTextButton = React.forwardRef<
       () =>
         ({
           ...style,
-          '--color-text-button-color': textColor,
-        }) as React.CSSProperties,
+          "--color-text-button-color": textColor,
+        } as React.CSSProperties),
       [textColor, style]
     );
 
@@ -108,7 +108,7 @@ export const ColorTextButton = React.forwardRef<
       <Button
         aria-label={label}
         aria-pressed={isActive}
-        data-active-state={isActive ? 'on' : 'off'}
+        data-active-state={isActive ? "on" : "off"}
         data-disabled={!canColorText}
         data-style="ghost"
         disabled={!canColorText}
@@ -123,7 +123,7 @@ export const ColorTextButton = React.forwardRef<
         {children ?? (
           <>
             <span
-              className="tiptap-button-color-text"
+              className="tiptap-button-color-text rounded-sm size-6"
               style={{ color: textColor }}
             >
               <Icon
@@ -142,4 +142,4 @@ export const ColorTextButton = React.forwardRef<
   }
 );
 
-ColorTextButton.displayName = 'ColorTextButton';
+ColorTextButton.displayName = "ColorTextButton";
