@@ -333,12 +333,13 @@ export function SimpleEditor() {
           className="simple-editor-content max-w-4xl"
         />
         <FloatingElement editor={editor}>
-          <Toolbar variant="floating">
+          <Toolbar variant="floating" className="rounded-none!">
             <ButtonGroup orientation="horizontal">
               <ToolbarGroup>
                 <TurnIntoDropdown
                   editor={editor}
                   hideWhenUnavailable={false}
+                  className="rounded-none!"
                   blockTypes={[
                     "paragraph",
                     "heading",
@@ -357,14 +358,15 @@ export function SimpleEditor() {
               </ToolbarGroup>
 
               <ToolbarSeparator />
-              <MarkButton type="bold" />
-              <MarkButton type="italic" />
-              <MarkButton type="underline" />
-              <MarkButton type="strike" />
+              <MarkButton type="bold" className="rounded-none!" />
+              <MarkButton type="italic" className="rounded-none!" />
+              <MarkButton type="underline" className="rounded-none!" />
+              <MarkButton type="strike" className="rounded-none!" />
 
               <ToolbarGroup>
                 <LinkPopover
                   editor={editor}
+                  className="rounded-none!"
                   hideWhenUnavailable={true}
                   autoOpenOnLinkActive={true}
                   onSetLink={() => console.log("Link set!")}
@@ -372,7 +374,10 @@ export function SimpleEditor() {
                     console.log("Popover opened:", isOpen)
                   }
                 />
-                <ColorTextPopover hideWhenUnavailable={true} />
+                <ColorTextPopover
+                  className="rounded-none!"
+                  hideWhenUnavailable={true}
+                />
               </ToolbarGroup>
             </ButtonGroup>
           </Toolbar>

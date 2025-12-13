@@ -58,7 +58,7 @@ const CardGroupLabel = forwardRef<HTMLDivElement, React.ComponentProps<"div">>(
       <div
         ref={ref}
         className={cn(
-          "text-xs text-muted-foreground font-medium py-1 text-gray-600",
+          "text-xs text-muted-foreground font-semibold py-1",
           className
         )}
         {...props}
