@@ -49,7 +49,9 @@ body,
 ::-webkit-scrollbar-track {
   background: transparent;
 }
-
+a {
+  cursor: pointer;
+}
 .tiptap.ProseMirror {
   font-family: "DM Sans", sans-serif;
 }
